@@ -2,4 +2,4 @@
 
 This is my first trial to create a Wiki
 
-[[https://github.com/acomin/HelloWorld/blob/master/Helloworld.pdf|alt=HW]]
+[[https://github.com/acomin/HelloWorld/blob/master/Helloworld.pdf "HW PDF"]
