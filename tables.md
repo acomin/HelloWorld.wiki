@@ -1,5 +1,3 @@
-![mw](img/HelloWorld_mini.png)
-
 ![HW_mini](https://github.com/acomin/HelloWorld/blob/master/Pictures/Helloworld_mini.png)
 
 | <font size="+1" style="color:red">Name</font>  | <font size="+1">Description</font> |
