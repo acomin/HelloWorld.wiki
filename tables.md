@@ -1,4 +1,4 @@
-![](img/HelloWorld_mini.png)
+![mw](/blob/master/img/HelloWorld_mini.png)
 
 | <font size="+1" style="color:red">Name</font>  | <font size="+1">Description</font> |
 | ------------- | ------------- |
